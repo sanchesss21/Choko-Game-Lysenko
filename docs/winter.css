@@ -1,0 +1,79 @@
+body{background:linear-gradient(170deg,#0b233d 12%,#527a91 54%,#e4b990);font-family:Arial,sans-serif}
+#mist{background:#06162ac9;backdrop-filter:blur(9px)}
+.home #mist{background:linear-gradient(90deg,#031327e8,#0619318c 31%,transparent 61%)!important}
+.home h1{font:normal clamp(68px,min(8.1vw,13vh),146px)/.96 Georgia,serif;letter-spacing:-.067em;text-shadow:0 3px 30px #02162b44;margin:4vh 0 6vh}
+.home h1 span{font:italic .72em/1.05 Georgia;letter-spacing:-.056em;padding-left:.02em}
+.home h1 b{font-weight:400;color:#ffdcaa}
+small{color:#ffd9a2;letter-spacing:.2em;font:600 11px/1.6 Arial;letter-spacing:.19em}
+button,.cta{font:600 15px Arial;border-radius:10px;box-shadow:none;padding:16px 22px}
+.cta{background:#ffdb9f;border:1px solid #ffe8c4;color:#2b211c}
+.home .cta{padding:20px 26px;display:flex;align-items:center;gap:16px}
+.cta:hover{background:#ffe6bf}
+h2,.sheet h2{font-weight:400;letter-spacing:-.035em}
+.faces button{border-radius:100%}.portrait{border:2px solid #e9c187;box-shadow:none}
+.map button{border-radius:10px;background:#0e2543ab}.map button:hover{background:#294664}
+.sheet{border-radius:14px}
+header button{border-radius:40px;background:#061a3280}
+.keys button{border-radius:45px}
+.paste{display:block;color:#fff;background:#041427aa;border:1px solid #fff6;padding:14px;border-radius:7px;font-size:16px}
+.home .link{color:#fff8e3;font-weight:400;font-size:13px;background:none;border:0;padding:14px 0;text-decoration:underline;text-underline-offset:5px}
+@media(max-aspect-ratio:1/1){
+.home #mist{background:linear-gradient(transparent 29%,#06172a55 45%,#06172ae8 74%)!important}
+.home h1{font-size:min(15vw,8vh);margin:10px 0 22px}.home main{padding-bottom:4vh}.home .cta{padding:16px 20px}
+}
+@media(max-height:520px) and (orientation:landscape){.home h1{font-size:12vh;margin:3vh 0}.home .cta{padding:12px 16px}}
+#hud{padding:11px 16px;border-radius:20px;background:#0b1e35dc;min-width:min(312px,88vw);box-shadow:0 3px 12px #0b233828;font:13px Arial}
+.readings{display:flex;align-items:center;justify-content:space-between;gap:12px}
+.hp{font:21px/1 Georgia;color:#ff6573;letter-spacing:3px}.hp i{color:#ffffff40;font-style:normal}
+.golden{color:#ffda84}progress{height:4px;margin-top:8px;accent-color:#ffdd80}
+progress::-webkit-progress-bar{background:#ffffff35;border-radius:4px}
+progress::-webkit-progress-value{background:#ffdd80;border-radius:4px}
+.keys button{background:#0a203bcc;color:white;border:1px solid #fff9;box-shadow:0 2px 14px #0a284128}
+.keys button:active{background:#21446e}
+#toast{color:white;text-shadow:0 1px 6px #092343,0 0 15px #092343}
+@media(max-height:540px){#hud{min-width:0;width:min(48vw,310px)}.play header{top:10px}.readings{gap:4px}.play header button{padding:9px}#hud{font-size:11px}.hp{font-size:16px}}
+body.play{background:#cfdfed url(ridge.webp) center top / max(100vw,120vh) auto no-repeat;min-height:100dvh}
+@media(min-aspect-ratio: 8/5){body.play{background-size:100vw 53vh}}
+.play .keys button{border-radius:100%;width:62px;height:62px;padding:0}
+.play .keys #act{width:76px;height:76px;border:2px solid #ffffffb8;font-size:13px}
+.play .keys{padding-bottom:env(safe-area-inset-bottom)}
+body.play{background-size:max(100vw,150vh) auto;background-color:#c3d5e8}
+/* Winter Adventure, shared responsive interface. */
+body.home{background:#081c34 url(keyart.webp) center center / cover no-repeat}
+body.home #alpine{visibility:hidden}
+body.home #mist{background:linear-gradient(90deg,#031428e6 0%,#03142886 34%,transparent 75%)!important}
+.home section{max-width:550px}.home h1{font-size:clamp(54px,8.4vw,126px);margin:20px 0 36px;line-height:.94}
+.home .cta{background:#f8d69c;color:#231c17;padding:20px 30px}
+.home .cta:hover{background:#fff1cc}
+.pick main section{width:min(1030px,100%);max-width:100%}
+.selection{display:grid;grid-template-columns:minmax(210px,0.92fr) minmax(300px,1fr);align-items:center;gap:clamp(24px,5vw,72px);text-align:left}
+.character-art{height:min(66vh,610px);position:relative;border:1px solid #e9c78e55;overflow:hidden;border-radius:18px;background:#183a53;box-shadow:0 16px 75px #020c23aa}
+.character-art img{width:100%;height:100%;object-fit:cover;object-position:center 35%;display:block}
+.character-index{position:absolute;bottom:16px;right:18px;padding:7px 12px;background:#0e253dbe;border-radius:20px;font:12px Arial;letter-spacing:.12em;color:#f5d49c}
+.character-details h2{font-size:clamp(32px,5vw,68px);line-height:1.02;margin:16px 0}
+.character-details .role{font:bold 18px Georgia;color:#ffdc9b;margin:16px 0 0}
+.character-details p{margin:10px 0 20px;color:#c5d6e7}
+.character-details nav{justify-content:flex-start}
+.character-details .faces{margin:22px 0 30px;gap:8px}
+.faces button img{width:clamp(36px,6vw,65px);aspect-ratio:1;object-fit:cover;object-position:50% 30%}
+.faces button.chosen{border-color:#f5ce88;box-shadow:0 0 20px #ffdd8840}
+.map button{border-radius:16px;min-height:112px;background:linear-gradient(135deg,#263e54,#122c47);box-shadow:0 8px 18px #0003}
+.map button:hover{background:linear-gradient(135deg,#3c5470,#152f4a)}
+body.end #mist{background:radial-gradient(ellipse at 50% 60%,#233b4d94,#071a30e8)}
+.letter{background:linear-gradient(145deg,#18304aee,#071b33ed);padding:clamp(24px,4vw,44px);border:1px solid #f3d49865;border-radius:24px;box-shadow:0 20px 80px #0005}
+.letter h2{color:#ffdc9b}.letter .note{font:20px/1.6 Georgia}
+.final-faces{display:flex;justify-content:center;gap:5px;margin:24px 0}
+.final-faces img{width:min(16%,76px);aspect-ratio:1;object-fit:cover;object-position:50% 32%;border-radius:100%;border:1px solid #f0cf98}
+@media(max-aspect-ratio:1/1){
+body.home{background-position:65% top;background-size:auto 67%;background-color:#061632}
+body.home #mist{background:linear-gradient(transparent 19%,#06163230 42%,#061632 72%)!important}
+.home h1{font-size:clamp(44px,13vw,76px);margin:12px 0 22px}.home section{margin:auto 0 0}
+.pick main{padding:64px 20px 20px}.selection{display:flex;flex-direction:column;gap:14px;text-align:center}
+.character-art{width:min(70vw,310px);height:min(36dvh,300px);border-radius:14px}
+.character-details h2{font:normal clamp(28px,7vw,44px)/1.04 Georgia;margin:12px 0}
+.character-details .role{margin:8px 0;font-size:16px}.character-details p{font-size:14px;margin:8px 0 15px}
+.character-details nav{justify-content:center}.character-details .faces{margin:10px 0 18px;gap:5px}
+.faces button img{width:clamp(39px,12vw,56px)}.character-details button.cta{padding:14px 24px}
+.letter .note{font-size:17px;line-height:1.45}
+}
+@media(max-height:540px) and (orientation:landscape){.character-art{height:68vh}.selection{gap:20px}.character-details p{margin:8px 0}.character-details .faces{margin:10px 0}.character-details h2{font-size:32px}}
