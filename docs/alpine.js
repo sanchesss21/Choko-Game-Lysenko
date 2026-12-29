@@ -141,6 +141,9 @@ put(P,a,h*.3,-62-4*C(i),24,h*.67,21,0x6986ab);put(P,a,h*.72,-62-4*C(i),10,h*.276
 for(let d of ds)for(let j=0;j<21;j++){
 let i=start+j,z=travel-i*5;if(!run&&d==1&&z>=0)continue;let b=abs(S(i*23+d*6)),v=d*(5.66+b*2.1)+(run?bend(z,travel):0)
 if(run&&!night){
+box(d*1.14+bend(z,travel),.009,z,.052,.011,1.63,0x6196bc,0,1)
+box(d*3.47+bend(z,travel),.009,z,.068,.013,2.5,0xc24774,0,1)
+
 group(v,0,z,i*.72,.79+.44*b,()=>powderFir(j<7))
 if(j<11)group(v*1.61,0,z-2,0,1.2+.33*C(i),()=>powderFir(false))
 if(j<12){e(v*1.65,-.57,z,5.9,.75+b,5.7,0xe7effa);e(v-1.35,.004,z,2.37,.023,.6,0xb4c9df)}
@@ -171,7 +174,7 @@ if(gl){gl.viewport(0,0,canvas.width,canvas.height)
 gl.clear(gl.COLOR_BUFFER_BIT|gl.DEPTH_BUFFER_BIT);gl.disable(gl.DEPTH_TEST)
 if(!run||level===3){gl.useProgram(sky);gl.uniform3f(gl.getUniformLocation(sky,'ratio'),r,0,vertical?.872:.787);gl.bindVertexArray(null);gl.drawArrays(gl.TRIANGLES,0,3)}
 }
-let yaw=run?(level===1?-.052:.075)+lean*.034:.669+.048*S(time*.28),pitch=run?(level===1?.324:.352):.325+.018*C(time*.33)
+let yaw=run?(level===1?-.052:0)+lean*.034:.669+.048*S(time*.28),pitch=run?(level===1?.324:.352):.325+.018*C(time*.33)
 let a=C(yaw),b=S(yaw),q=C(pitch),p=S(pitch)
 let target=run?[x*.53,level===3?2.9:1.1,-3.3]:[0,1.28,.98],distance=run?(level===1?(vertical?10.85:11.2):vertical?12:12.4):vertical?11:9.6
 let f=run?Math.min(1.67,r*2.18):vertical?r*2.55:2.08

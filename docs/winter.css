@@ -39,7 +39,7 @@ body.play{background:#cfdfed url(ridge.webp) center top / max(100vw,120vh) auto 
 .play .keys{padding-bottom:env(safe-area-inset-bottom)}
 body.play{background-size:max(100vw,150vh) auto;background-color:#c3d5e8}
 /* Winter Adventure, shared responsive interface. */
-body.home{background:#081c34 url(keyart.webp) center center / cover no-repeat}
+body.home{background:#081c34 url(night.webp) center center / cover no-repeat}
 body.home #alpine{visibility:hidden}
 body.home #mist{background:linear-gradient(90deg,#031428e6 0%,#03142886 34%,transparent 75%)!important}
 .home section{max-width:550px}.home h1{font-size:clamp(54px,8.4vw,126px);margin:20px 0 36px;line-height:.94}
@@ -77,3 +77,29 @@ body.home #mist{background:linear-gradient(transparent 19%,#06163230 42%,#061632
 .letter .note{font-size:17px;line-height:1.45}
 }
 @media(max-height:540px) and (orientation:landscape){.character-art{height:68vh}.selection{gap:20px}.character-details p{margin:8px 0}.character-details .faces{margin:10px 0}.character-details h2{font-size:32px}}
+body.home #mist{background:linear-gradient(90deg,#070619f2, #09051a99 35%,transparent 70%)!important}
+body.home h1{font:1000 italic clamp(84px,10vw,170px)/.88 Arial,sans-serif;letter-spacing:-.08em;color:#fff;text-shadow:0 6px 0 #85215a;margin:28px 0 42px}
+body.home h1 span{font:bold italic .35em/1.4 Arial;letter-spacing:.045em;text-transform:uppercase;color:#74eaff;text-shadow:none}
+body.home h1 b{font:900 italic .65em/.98 Arial;letter-spacing:-.07em;color:#ffcb71;text-transform:uppercase}
+body.home nav{gap:12px}body.home small{color:white}body.home .cta,body .cta{background:#ffca62;color:#170c21;font-weight:900;border:none;box-shadow:0 3px 0 #d64a53;border-radius:6px}
+body:not(.home):not(.play) #alpine{visibility:hidden}body:not(.home):not(.play){background:#070a1a url(night.webp) center/cover}
+body:not(.home):not(.play) #mist{background:linear-gradient(112deg,#080719d9,#15142cef);backdrop-filter:blur(13px)}
+body.story section{width:min(960px,100%)}body.story .character-art,body.pick .character-art{height:auto;aspect-ratio:1;animation:arrive .6s both;border-radius:0;mask-image:linear-gradient(black 76%,transparent)}
+@keyframes arrive{from{opacity:0;clip-path:inset(0 90% 0 0)}to{opacity:1;clip-path:inset(0)}}
+body.pick .character-index{display:none}body.pick .faces img,body.pick .faces button{border-radius:6px}body.pick .faces button.chosen{border-color:#55edff;box-shadow:0 0 18px #4de9ff59;transform:translateY(-5px)}
+body .character-details h2,body.mapview h2,body.brief h2,body.result h2{font:900 italic clamp(34px,4.6vw,72px)/1 Arial;text-transform:uppercase;letter-spacing:-.045em;color:white}
+body .character-details .role{color:#6fe7ff;font:800 17px Arial}
+body .map button{position:relative;overflow:hidden;isolation:isolate;min-height:145px}
+.map button:before{content:"";position:absolute;inset:0;background:linear-gradient(90deg,#080615ed 10%,#08061555),var(--art) center 36%/cover;z-index:-1;transition:transform .4s}
+.map button:hover:before{transform:scale(1.09)}
+.map button:nth-child(1){--art:url(ridge.webp)}.map button:nth-child(2){--art:url(frost.webp)}.map button:nth-child(3){--art:url(fighter-4.webp)}.map button:nth-child(4){--art:url(night.webp)}
+body.arcade .arcade-shell{width:min(88vw,66dvh,600px)}body.arcade .arcade-board{height:auto;aspect-ratio:1}body.arcade section{max-width:100%}
+body.arcade #mist{background:#070619df}body.arcade main{overflow:auto}
+#laneHint{white-space:nowrap;color:#65edff;font-weight:bold}
+@media(max-aspect-ratio:1/1){body.home{background-position:77% top;background-size:auto 61%;background-color:#090819}body.home #mist{background:linear-gradient(transparent 27%,#090819 60%)!important}body.home h1{font-size:min(19vw,10vh);margin:16px 0 24px}body.home main{padding:0 10px 6vh}body.home nav{justify-content:center}body.home nav button{padding:14px;font-size:14px}body.pick .character-art,body.story .character-art{width:min(80vw,35dvh)}body .map button{min-height:123px;padding:12px 9px}body .map b{font-size:16px}body .map em{line-height:1.3}body .character-details h2{font-size:8vw}}
+@media(max-height:520px) and (orientation:landscape){body.home h1{font-size:17vh;margin:12px 0 22px}body.arcade main{padding:4px}body.arcade .arcade-shell{width:65vh}body .map button{min-height:85px}body .character-details h2{font-size:7vh}#laneHint{bottom:15px}}
+body.home h1{font-size:min(10vw,14vh,128px)}body.home h1 b{font-size:.58em}
+body.pick .character-art img,body.story .character-art img{object-position:top;transform-origin:50% 15%}
+body.pick .character-art img{animation:heroEnter .48s cubic-bezier(.13,.8,.2,1) both,heroIdle 4s ease-in-out .5s infinite}
+@media(max-aspect-ratio:1/1){body.home h1{font-size:min(20vw,11.5vh)}body.home h1 b{font-size:.58em}body.home{background-position:76% top}}
+@media(max-height:540px) and (orientation:landscape){body.home h1{font-size:16vh}}
