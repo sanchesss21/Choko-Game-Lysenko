@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "status": "candidate sources; no new asset files imported",
+  "status": "isolated studio prototype; existing public game unchanged",
   "format": "glb",
   "units": "m",
   "upAxis": "Y",
@@ -47,6 +47,14 @@
       "purpose": "optional SFX"
     }
   ],
-  "importedAssets": [],
+  "importedAssets": [
+    {
+      "asset": "Winter courier GLB",
+      "source": "https://github.com/makehumancommunity/makehuman",
+      "license": "CC0-1.0 core graphical assets",
+      "changes": "male morph, source skin weights, original winter outfit and PBR materials, three original animations, Blender GLB export",
+      "destination": "Independent Site authoring/ and dist/courier.glb"
+    }
+  ],
   "privacy": "no source family photos, photo textures, or private source files in public repo or bundles"
 }
