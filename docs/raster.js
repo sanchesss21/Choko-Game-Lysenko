@@ -23,9 +23,9 @@ for(let i=row*w+start,k=row*w+last;i<k;i++,z+=dz)if(z>depth[i]){pixels[i]=c;dept
 let points=new Float64Array(9)
 return function(groups,eye,R,U,F,f,ox,oy,stage){
 if(w!=canvas.width||h!=canvas.height)resize()
-let day=stage>=0&&stage<3;if(day)pixels.fill(0);else pixels.set(sky);depth.fill(0)
+let day=stage>=0&&stage<3;if(day||stage===-2)pixels.fill(0);else pixels.set(sky);depth.fill(0)
 let scale=h*f*.5,cx=w*(1+ox)*.5,cy=h*(1-oy)*.5
-for(let y=0;y<h;y++){
+for(let y=0;stage!==-2&&y<h;y++){
 let slope=(cy-y)/scale,dy=F[1]+U[1]*slope
 if(dy>=-.04)continue
 let z=-dy/eye[1],fog=min(1,.014/z)
@@ -50,7 +50,7 @@ if(!ok)continue
 let x=(v[i+3]+v[i+9]+v[i+15])*ia/3,y=(v[i+4]+v[i+10]+v[i+16])*ib/3,z=(v[i+5]+v[i+11]+v[i+17])*ic/3
 let a=d[j]*x+d[j+3]*y+d[j+6]*z,b=d[j+1]*x+d[j+4]*y+d[j+7]*z,c=d[j+2]*x+d[j+5]*y+d[j+8]*z
 if(a*X+b*Y+c*Z>0)continue
-let l=max(0,a*.62+b*.69-c*.37),k=.66+b*.22,light=d[j+15]==2
+let l=max(0,a*.62+b*.69+c*.37),k=.66+b*.22,light=d[j+15]==2
 let color=pack(red*(light?1:k+.44*l)*(1-fog)+fog*185,green*(light?1:k+.06+.28*l)*(1-fog)+202*fog,blue*(light?1:k+.15+.08*l)*(1-fog)+223*fog)
 triangle(points[0],points[1],points[2],points[3],points[4],points[5],points[6],points[7],points[8],color)
 }}

@@ -105,7 +105,7 @@ all.push(...items.filter(o=>!o.done));for(let o of all.sort((a,b)=>b.z-a.z)){let
 let X=W/2+x*unit;oval(X,base,1.4*unit,.23*unit,'#2f476544');at(X,base-sin(jump*Math.PI)*unit*1.7,unit*.86,team)
 if(shot){let k=1-shot.time/.28,o=shot.target,[a,b,s]=proj(o?o.x:x,o?o.z-dist:25);oval(X*(1-k)+a*k,base-unit-(base-unit-b+s)*k-unit*sin(k*Math.PI),9,9,level==2?'white':'#ff4727')}}
 let lastScene=false,sceneMode="";function frame(ms){let dt=min(.125,Math.max(0,(ms-last)/1000));last=ms;if(!paused)t+=dt;g.clearRect(0,0,W,H);if(mode=='play'&&!paused)update(dt)
-if(alpine){try{if((mode=="play"&&!paused)||!lastScene||sceneMode!==mode)alpine(t,mode=="play");lastScene=true;sceneMode=mode}catch(err){console.error(err);alpine=null;$('#alpine').style.display='none'}}
+if(alpine){try{if(mode==="pick"||(mode=="play"&&!paused)||!lastScene||sceneMode!==mode)alpine(t,mode=="play");lastScene=true;sceneMode=mode}catch(err){console.error(err);alpine=null;$('#alpine').style.display='none'}}
 if(!alpine){if(mode=='play')world();else if(mode=='home'){let a=W<=H;at(W*(a?.5:.72),H*(a?.43:.75),Math.min(W/7,H/7),()=>{if(imgs.length)team();else cabin()})}}
 for(let i=1;i<105;i++)oval((i*773+22*sin(t*.7+i))%W,(i*131+t*(12+i%57))%H,.55+i%4*.45,.55+i%4*.45,'#ffffffa1')
 if(mode==='play'&&immunity>1.12){
