@@ -1,0 +1,52 @@
+{
+  "schemaVersion": 1,
+  "status": "candidate sources; no new asset files imported",
+  "format": "glb",
+  "units": "m",
+  "upAxis": "Y",
+  "forwardAxis": "+Z for character; map camera convention explicitly",
+  "candidates": [
+    {
+      "source": "https://polyhaven.com/license",
+      "license": "CC0-1.0",
+      "purpose": "environment textures and HDRI"
+    },
+    {
+      "source": "https://kenney.nl/assets",
+      "license": "verify each pack",
+      "purpose": "city props and UI"
+    },
+    {
+      "source": "https://quaternius.com/packs/ultimatedanimatedcharacter",
+      "license": "CC0-1.0 for this pack; check other packs",
+      "purpose": "model and animation reference"
+    },
+    {
+      "source": "https://kaylousberg.com/game-assets/character-animations",
+      "license": "CC0-1.0",
+      "purpose": "humanoid animation retargeting"
+    },
+    {
+      "source": "https://github.com/makehumancommunity/mpfb2",
+      "license": "GPL-3.0-or-later code; CC0 bundled assets",
+      "purpose": "human base meshes"
+    },
+    {
+      "source": "https://www.mixamo.com/",
+      "license": "royalty-free project use; check redistribution",
+      "purpose": "optional animation; account needed"
+    },
+    {
+      "source": "https://gdc.sonniss.com/",
+      "license": "royalty-free project use; check redistribution",
+      "purpose": "optional SFX"
+    },
+    {
+      "source": "https://freesound.org/",
+      "license": "prefer verified CC0 files",
+      "purpose": "optional SFX"
+    }
+  ],
+  "importedAssets": [],
+  "privacy": "no source family photos, photo textures, or private source files in public repo or bundles"
+}
